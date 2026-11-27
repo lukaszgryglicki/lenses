@@ -31,6 +31,8 @@
 - Nikon TC-201
 - Nikon D600 fs-mono body
 - Nikon Df body
+- MiNT RF70 with 93/5.6 lens (88x62 mm image).
+- Polaroid 680 with 116/8 lens (79x77 mm image).
 - SIGMA 28-105mm F2.8 DG DN ART Sony-E
 - Soligor 35/3.5
 - Sony A7C II body fs (with clip-in filters: UV/IR cut, FS, IR780, IR-Chrome, HSK)
