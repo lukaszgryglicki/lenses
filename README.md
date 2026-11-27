@@ -7,7 +7,6 @@
 - EL-Nikkor 105/5.6
 - EL-Nikkor 135/5.6
 - Fisheye Nikkor 16/2.8 Ai
-- Fujinon GF 20-35/4
 - IRIX 11/4 Nikon-F
 - Kuribayashi clone 35/3.5
 - Leitz Super-Angulon 21/4
@@ -31,7 +30,7 @@
 - Nikon TC-201
 - Nikon D600 fs-mono body
 - Nikon Df body
-- MiNT RF70 with 93/5.6 lens (88x62 mm image).
+- MiNT RF70 with 93/5.6 lens (99x62 mm image).
 - Polaroid 680 with 116/8 lens (79x77 mm image).
 - SIGMA 28-105mm F2.8 DG DN ART Sony-E
 - Soligor 35/3.5
